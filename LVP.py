@@ -12,7 +12,7 @@ def longestValidParentheses(s):
                 count = max(count , i-stk[-1]) 
     return count
 
-# here i use a simple stack to keep track of the indices of the parentheses
+# here i use a simple stack to keep track of the index of the parentheses
 # when we encounter a '(', we push its index onto the stac 
 # When we encounter a ')' we pop the top index from the stack If the stack becomes empty after popping
 # it means we have found a valid substring, and we update the count accordingly
